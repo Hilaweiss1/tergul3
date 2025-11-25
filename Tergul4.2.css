@@ -1,0 +1,39 @@
+.relative {
+    position: relative;
+    width: 300px;
+    height: 150px;
+    background-color: yellow;
+    border-style: solid;
+}
+.relative h3 {
+    float: right;
+}
+
+
+.absolute {
+    position: absolute;
+    width: 100px;
+    height: 15px;
+    background-color: green;
+    border-style: solid;
+}
+
+.fixed {
+    position: fixed;
+    top: 55px; 
+    left: 10px;
+    width: 230px;
+    height: 150px;
+    background-color: pink;
+    border-style: solid;
+}
+.p{
+    float: right;
+    width: 210px;
+    height: 140px;
+    background-color: blueviolet;
+    border-style: solid;
+}
+.p2{
+    position: fixed;
+}
